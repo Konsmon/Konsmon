@@ -3204,6 +3204,12 @@ an enclosing scope and should be rebound there.</p>
           window.top.location.href = "https://docs.python.org/3/tutorial/index.html";
         }
       });
+      document.addEventListener("mousedown", function (event) {
+        if (event.button === 1) {
+          event.preventDefault();
+          window.top.location.href = "https://docs.python.org/3/tutorial/index.html";
+        }
+      });
     </script>
   </body>
 </html>
