@@ -3,7 +3,7 @@
 // File URIs must begin with either one or three forward slashes
 const _is_file_uri = (uri) => uri.startsWith("file:/");
 
-const _IS_LOCAL = _is_file_uri(window.location.href);
+const _IS_LOCAL = _is_file_uri(window.location.href) || !window.location.hostname.endsWith("python.org");
 const _CURRENT_RELEASE = DOCUMENTATION_OPTIONS.VERSION || "";
 const _CURRENT_VERSION = _CURRENT_RELEASE.split(".", 2).join(".");
 const _CURRENT_LANGUAGE = (() => {
