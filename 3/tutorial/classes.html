@@ -1754,13 +1754,13 @@ an enclosing scope and should be rebound there.</p>
 <section id="pytania-moduly">
 <h2><span class="section-number">9.11. </span>Pytania — moduły i pakiety<a class="headerlink" href="#pytania-moduly" title="Link to this heading">¶</a></h2>
 <p id="q-146"><strong>146. W katalogu głównym programu znajduje się podkatalog dir0, w nim podkatalog dir1, a wewnątrz niego moduł bib.py z funkcją func(). Która instrukcja poprawnie zaimportuje tę funkcję pod aliasem bibfunc?</strong></p>
-<p><strong>Odpowiedź:</strong> <code class="docutils literal notranslate"><span class="pre">from dir0.dir1.bib import func as bibfunc</span></code> 됷 됸 됹 됺 됻 Pakiet zamienia hierarchię katalogów na przestrzeń nazw, w której kolejne podkatalogi i moduły wskazujemy kropką.</p>
+<p><strong>Odpowiedź:</strong> <code class="docutils literal notranslate"><span class="pre">from dir0.dir1.bib import func as bibfunc</span></code> Pakiet zamienia hierarchię katalogów na przestrzeń nazw, w której kolejne podkatalogi i moduły wskazujemy kropką.</p>
 <p id="q-147"><strong>147. Które miejsce jest przeszukiwane przez interpreter Pythona jako pierwsze podczas próby odnalezienia importowanego modułu?</strong></p>
-<p><strong>Odpowiedź:</strong> Katalog główny programu, czyli katalog, w którym zapisany jest uruchamiany plik najwyższego poziomu. 됷 됸 됹 됺 됻 Kolejność w sys.path: katalog główny programu → PYTHONPATH → biblioteka standardowa → site-packages.</p>
+<p><strong>Odpowiedź:</strong> Katalog główny programu, czyli katalog, w którym zapisany jest uruchamiany plik najwyższego poziomu. Kolejność w sys.path: katalog główny programu → PYTHONPATH → biblioteka standardowa → site-packages.</p>
 <p id="q-148"><strong>148. Które zdanie na temat pliku __init__.py w pakietach Pythona jest prawdziwe?</strong></p>
 <p><strong>Odpowiedź:</strong> Kod zapisany w pliku <code class="docutils literal notranslate"><span class="pre">__init__.py</span></code> jest uruchamiany automatycznie przy pierwszym imporcie pakietu i może służyć m.in. do jego inicjalizacji.</p>
 <p id="q-149"><strong>149. Jaką wartość przyjmuje specjalny atrybut __name__ w module, który został uruchomiony bezpośrednio jako plik najwyższego poziomu?</strong></p>
-<p><strong>Odpowiedź:</strong> Wartość <code class="docutils literal notranslate"><span class="pre">&#x27;__main__&#x27;</span></code>. 됷 됸 됹 됺 됻 Przy imporcie <code class="docutils literal notranslate"><span class="pre">__name__</span></code> przyjmuje nazwę modułu.</p>
+<p><strong>Odpowiedź:</strong> Wartość <code class="docutils literal notranslate"><span class="pre">&#x27;__main__&#x27;</span></code>. Przy imporcie <code class="docutils literal notranslate"><span class="pre">__name__</span></code> przyjmuje nazwę modułu.</p>
 <p id="q-150"><strong>150. Który atrybut zaimportowanego obiektu modułu jest słownikiem zawierającym spis wszystkich atrybutów jego przestrzeni nazw?</strong></p>
 <p><strong>Odpowiedź:</strong> <code class="docutils literal notranslate"><span class="pre">__dict__</span></code></p>
 <p id="q-151"><strong>151. Co w języku Python oznacza mieszany tryb użycia modułu?</strong></p>
@@ -3064,19 +3064,19 @@ an enclosing scope and should be rebound there.</p>
 <li><a class="reference internal" href="#">9. Classes</a><ul>
 <li><a class="reference internal" href="#a-word-about-names-and-objects">9.1. A Word About Names and Objects</a></li>
 <li><a class="reference internal" href="#python-scopes-and-namespaces">9.2. Python Scopes and Namespaces</a></li>
-<li><a class="reference internal" href="#pytania-oop">9.3. Pytania — programowanie obiektowe</a></li>
-<li><a class="reference internal" href="#zadania-klasy">9.4. Zadania — klasy</a></li>
-<li><a class="reference internal" href="#pytania-deskryptory">9.5. Pytania — deskryptory, property i type</a></li>
-<li><a class="reference internal" href="#zadania-deskryptory">9.6. Zadania — deskryptory i property</a></li>
-<li><a class="reference internal" href="#pytania-dekoratory">9.7. Pytania — dekoratory</a></li>
-<li><a class="reference internal" href="#zadania-dekoratory">9.8. Zadania — dekoratory</a></li>
-<li><a class="reference internal" href="#pytania-wyjatki">9.9. Pytania — wyjątki</a></li>
-<li><a class="reference internal" href="#zadania-wyjatki">9.10. Zadania — wyjątki</a></li>
-<li><a class="reference internal" href="#pytania-moduly">9.11. Pytania — moduły i pakiety</a></li>
-<li><a class="reference internal" href="#pytania-docstringi">9.12. Pytania — docstringi</a></li>
-<li><a class="reference internal" href="#zadania-docstringi">9.13. Zadania — docstringi</a></li>
-<li><a class="reference internal" href="#pytania-struktury">9.14. Pytania — struktury danych</a></li>
-<li><a class="reference internal" href="#pytania-numpy">9.15. Pytania — NumPy, Pandas i Matplotlib</a></li>
+<li><a class="reference internal" href="#pytania-oop">9.3. A First Look at Classes</a></li>
+<li><a class="reference internal" href="#zadania-klasy">9.3.1. Class Definition Syntax</a></li>
+<li><a class="reference internal" href="#pytania-deskryptory">9.3.2. Class Objects</a></li>
+<li><a class="reference internal" href="#zadania-deskryptory">9.3.3. Instance Objects</a></li>
+<li><a class="reference internal" href="#pytania-dekoratory">9.3.4. Method Objects</a></li>
+<li><a class="reference internal" href="#zadania-dekoratory">9.3.5. Class and Instance Variables</a></li>
+<li><a class="reference internal" href="#pytania-wyjatki">9.4. Random Remarks</a></li>
+<li><a class="reference internal" href="#zadania-wyjatki">9.5. Inheritance</a></li>
+<li><a class="reference internal" href="#pytania-moduly">9.5.1. Multiple Inheritance</a></li>
+<li><a class="reference internal" href="#pytania-docstringi">9.6. Private Variables</a></li>
+<li><a class="reference internal" href="#zadania-docstringi">9.8. Iterators</a></li>
+<li><a class="reference internal" href="#pytania-struktury">9.9. Generators</a></li>
+<li><a class="reference internal" href="#pytania-numpy">9.10. Generator Expressions</a></li>
 </ul>
 </li>
 </ul>
